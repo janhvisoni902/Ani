@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Animation exp</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <!-- Intro section  -->
+  <section class="intro">
+    <h1>I create modern websites that feel effortlessly personal</h1>
+  </section>
+
+  <!-- Sticky Columns -->
+   <section class="sticky-cols">
+    <div class="sticky-cols-wrapper"><!--Page scrolls BUT this element stays fixed -->
+      <!-- Column 1 -->
+       <div class="col col-1">
+        <div class="col-content-wrapper"><!--This wrapper is for animation control.column → scroll animation-->
+         <h1>
+          We design spaces where comfort meets quiet sophistication.</h1>
+        <p>
+          Layered textures, rich tones, and thoughtful details come
+						together to create interiors that feel lived-in yet elevated.
+        </p>
+        </div>
+       </div>
+     
+          <!-- Column 2 -->
+           <div class="col col-2">
+           <div class="col-img col-img-1">
+            <div class="col-img-wrapper">
+              <img src="https://images.pexels.com/photos/1579739/pexels-photo-1579739.jpeg" alt="" />
+				</div>
+			</div>
+
+      <div class="col-img col-img-2">
+				<div class="col-img-wrapper">
+					<img src="https://images.pexels.com/photos/29240579/pexels-photo-29240579.jpeg" alt="" />
+				</div>
+			</div>
+		</div>
+
+    <!-- Column 3 -->
+		<div class="col col-3">
+			<div class="col-content-wrapper">
+				<h1>Our interiors are crafted to feel as calm as they look.</h1>
+				<p>
+					Each space is designed with intentional balance between warmth and
+					modernity, light and shadow, function and beauty.
+				</p>
+			</div>
+      <div class="col-content-wrapper-2">
+				<h1>
+					Every detail is chosen to bring ease and elegance into your space.
+				</h1>
+				<p>
+          From custom furnishings to ambient lighting, we shape environments
+					that reflect your lifestyle with timeless clarity.
+				</p>
+			</div>
+		</div>
+    <!-- Column 4 -->
+		<div class="col col-4">
+			<div class="col-img">
+				<div class="col-img-wrapper">
+					<img src="https://images.pexels.com/photos/776538/pexels-photo-776538.jpeg" alt="" />
+				</div>
+			</div>
+		</div>
+
+  </div>
+   </section>
+
+   <!-- outro -->
+    <section class="outro">
+    <h1>Timeless designs begin with a conversation</h1>
+    </section>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/ScrollTrigger.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.14.1/dist/SplitText.min.js"></script>
+    <script src="https://unpkg.com/lenis@1.3.17/dist/lenis.min.js"></script>
+
+    <script src="script.js"></script>
+  </body>
+</html>
